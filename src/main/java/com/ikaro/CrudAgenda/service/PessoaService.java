@@ -30,5 +30,6 @@ public class PessoaService {
                 .telefone(atualizacoes.getTelefone()!=null ? atualizacoes.getTelefone() : atualizar.getTelefone())
                 .endereco(atualizacoes.getEndereco()!=null ? atualizacoes.getEndereco() : atualizar.getEndereco())
                 .id(atualizar.getId()).build();
+        pessoaRepository.save(atualizado);
     }
 }
